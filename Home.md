@@ -1,1 +1,1 @@
-Nothing here yet! :smile: 
+Nothing here yet but be sure to check out the [PSUControl Wiki](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki) which might have some helpful info.
